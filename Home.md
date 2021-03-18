@@ -1,1 +1,1 @@
-Welcome to the testymctestface wiki!
+Push the button
